@@ -73,7 +73,6 @@ The first sampled answer was also correct on this example. This demonstrates the
 
 - **Full name:** Sarvesh Gharat
 - **Email:** sarveshgharat19@gmail.com
-- **Additional team members:** None; solo entry.
 
 ## Submission links
 
