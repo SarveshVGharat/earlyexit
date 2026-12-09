@@ -1,0 +1,6 @@
+# CUDA-enabled PyTorch is supplied by the Runpod PyTorch template.
+# Do not replace that working installation to satisfy this project.
+transformers==4.57.3
+streamlit==1.68.0
+accelerate>=1,<2
+safetensors>=0.4
